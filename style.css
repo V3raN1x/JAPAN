@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Montserrat, sans-serif;
+  list-style: none;
+  text-decoration: none;
+  color: white;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 1;
+  background-image: url(./img/5465641077722254530_121.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  background-size: cover;
+  height: 100vh;
+}
+
+.container {
+  max-width: 1280px;
+  width: 90%;
+  margin: auto;
+  padding: 0 30px;
+}
+
+.header {
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h3 {
+  font-size: 18px;
+}
+
+.header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.header nav li a {
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+}
+
+.header nav li a:hover {
+  border-bottom: 1px solid rgb(98, 216, 255);
+}
+
+#hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.hero .hero-text {
+  margin-top: 80px;
+  width: 400px;
+}
+
+.hero .hero-text h1 {
+  font-size: 60px;
+  font-weight: 600;
+}
+
+.hero .hero-text .opp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 50px 0;
+}
+
+.hero .hero-text .opp ion-icon {
+  font-size: 60px;
+}
+
+.hero .hero-text .opp p {
+  font-size: 16px;
+}
+
+.hero .hero-text button {
+  padding: 15px 45px;
+  background: rgb(98, 216, 255);
+  border: none;
+  border-radius: 3px;
+  color: black;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.hero .hero-block {
+  width: 250px;
+  height: 148px;
+  background: rgba(76, 76, 76, 0.636);
+  display: flex;
+  align-items: center;
+  margin: -45px 0 0 65%;
+  padding: 22px;
+}
+
+.hero .hero-block h6 {
+  font-weight: 600;
+  padding-bottom: 9px;
+}
+
+.hero .hero-block p {
+  font-size: 9px;
+  line-height: 22px;
+  letter-spacing: 0.5px;
+}
+
+.Time {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 30px;
+  margin-bottom: 50px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.Time .ion {
+  display: flex;
+  gap: 80px;
+}
+
+.Time .ion a {
+  color: white;
+}
+
+.Time .ion a:hover {
+  color: rgb(239, 28, 225);
+}
+
+.T1me {
+  display: flex;
+  gap: 60px;
+}
+
+.T1me h3 {
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.T1me h3 span {
+  font-size: 16px;
+  display: block;
+}
+
